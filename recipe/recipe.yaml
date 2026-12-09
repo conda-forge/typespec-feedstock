@@ -1,5 +1,5 @@
 context:
-  version: "1.18.1"
+  version: "1.19.0"
 
 package:
   name: typespec
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@typespec/compiler/-/compiler-${{ version }}.tgz
-  sha256: 589259787ac3e6179ef8f068b51d80040fb6ba8e5dce3c9a47b5a87c647d2448
+  sha256: 7426ee29eaea468309a33348a65b16e70b1590313109f9cc9e38b426ce529a33
 
 build:
   number: 0
